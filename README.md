@@ -31,13 +31,15 @@ Download on Cafe Bazaar
 Developed with passion by Furrom Studio.
 
 
+
 ## 🎬 Official Game Trailer
 
 <p align="center">
-  <a href="[YOUTUBE_VIDEO_URL](https://www.aparat.com/v/vew8y05
+  <a href="(https://www.aparat.com/v/vew8y05
 )">
-    [▶️ Watch the Official Trailer on YouTube](YOUR_VIDEO_LINK)
+    ▶️ Watch the Official Trailer
   </a>
 </p>
+
 
 
