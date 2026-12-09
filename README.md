@@ -37,7 +37,8 @@ Developed with passion by Furrom Studio.
 <p align="center">
   <a href="(https://www.aparat.com/v/vew8y05
 )">
-    ▶️ Watch the Official Trailer
+    [▶️ Watch the Official Trailer on YouTube](https://www.aparat.com/v/vew8y05
+)
   </a>
 </p>
 
