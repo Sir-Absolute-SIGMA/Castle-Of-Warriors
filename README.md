@@ -35,7 +35,7 @@ Developed with passion by Furrom Studio.
 <p align="center">
   <a href="[YOUTUBE_VIDEO_URL](https://www.aparat.com/v/vew8y05
 )">
-    <img src="THUMBNAIL_IMAGE_URL"
+    <!-- <img src="THUMBNAIL_IMAGE_URL" -->
          alt="Castle Of Warriors Trailer"
          width="600">
   </a>
