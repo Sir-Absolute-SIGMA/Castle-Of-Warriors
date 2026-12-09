@@ -36,7 +36,7 @@ Developed with passion by Furrom Studio.
 <p align="center">
   <a href="[YOUTUBE_VIDEO_URL](https://www.aparat.com/v/vew8y05
 )">
-    ▶️ Watch the Official Trailer
+    [▶️ Watch the Official Trailer on YouTube](YOUR_VIDEO_LINK)
   </a>
 </p>
 
