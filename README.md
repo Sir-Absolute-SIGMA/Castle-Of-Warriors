@@ -29,3 +29,19 @@ I independently developed the game and handled its development process. The UI p
 Download on Cafe Bazaar
 
 Developed with passion by Furrom Studio.
+
+## 🎬 Official Game Trailer
+
+<p align="center">
+  <a href="[YOUTUBE_VIDEO_URL](https://www.aparat.com/v/vew8y05
+)">
+    <img src="THUMBNAIL_IMAGE_URL"
+         alt="Castle Of Warriors Trailer"
+         width="600">
+  </a>
+</p>
+
+<p align="center">
+  ▶️ Click the image to watch the trailer!
+</p>
+
